@@ -40,3 +40,6 @@ next-env.d.ts
 
 *storybook.log
 storybook-static
+
+# personal Claude instructions
+CLAUDE.local.md
